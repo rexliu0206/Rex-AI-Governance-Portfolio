@@ -13,6 +13,6 @@ This repository hosts the current interactive 23-page AI governance portfolio. P
 
 ## View the portfolio
 
-Start with [the site entry](index.html), or download the repository and open the entry in your browser. The 23-page portfolio presents the design and evaluation material alongside contextual runtime evidence.
+[index.html](index.html) is the portfolio's HTML source on GitHub. Download and extract the repository, then open index.html in your browser to view the portfolio. The 23-page portfolio presents the design and evaluation material alongside contextual runtime evidence.
 
 © 2026 Rex Liu.
