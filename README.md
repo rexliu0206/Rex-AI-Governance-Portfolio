@@ -13,11 +13,11 @@ This repository hosts the current interactive 23-page AI governance portfolio. P
 
 ## Evidence boundary
 
-The portfolio distinguishes internal acceptance, runtime evidence, known limitations, and claims that are not yet externally validated.
+The portfolio presents recorded acceptance, runtime evidence and the scope of individual evaluations.
 
 ## View the portfolio
 
-[index.html](index.html) is the portfolio's HTML source on GitHub. Download and extract the repository, then open index.html in your browser to view the portfolio. The 23-page portfolio presents the design and evaluation material alongside contextual runtime evidence.
+[index.html](index.html) is the portfolio's HTML source on GitHub. Download and extract the repository, then open index.html in your browser to view the portfolio. Use the scrollable evidence viewer on page 2 to navigate the original chronological capture through its contextual anchors.
 
 GitHub Pages entry: `index.html`. It redirects to [TATCEP_23P_Final.html](TATCEP_23P_Final.html), the tracked 23-page document with embedded page images. The earlier [publication workflow](.github/workflows/publish-tatcep.yml) refers to a separate source HTML and checked image that are not part of this repository snapshot; opening the tracked HTML does not require running that workflow.
 
