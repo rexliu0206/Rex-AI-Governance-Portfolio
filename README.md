@@ -11,12 +11,8 @@ This repository hosts the current interactive 23-page AI governance portfolio. P
 - Business systems and operational prototypes
 - Human-in-the-loop decision control
 
-## Evidence boundary
+## View the portfolio
 
-The portfolio distinguishes internal acceptance, runtime evidence, known limitations, and claims that are not yet externally validated.
-
-## Site
-
-GitHub Pages entry: `index.html`
+Start with [the site entry](index.html), or download the repository and open the entry in your browser. The 23-page portfolio presents the design and evaluation material alongside contextual runtime evidence.
 
 © 2026 Rex Liu.
